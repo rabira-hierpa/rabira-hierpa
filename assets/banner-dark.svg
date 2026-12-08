@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="Rabira Hierpa — GIS and full-stack developer">
-<title>Rabira Hierpa — GIS and full-stack developer</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="Rabra Hierpa — GIS and full-stack developer">
+<title>Rabra Hierpa — GIS and full-stack developer</title>
 
 <defs>
   <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
@@ -21,7 +21,7 @@
 </g>
 <circle cx="960" cy="100" r="12" fill="#facc15" stroke="#ef4444" stroke-width="4"/>
 <text x="56" y="92" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, system-ui, sans-serif" font-size="20" font-weight="500" fill="#ef4444">rz-codes</text>
-<text x="56" y="150" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, system-ui, sans-serif" font-size="52" font-weight="700" fill="#f3f3f3">Rabira Hierpa</text>
+<text x="56" y="150" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, system-ui, sans-serif" font-size="52" font-weight="700" fill="#f3f3f3">Rabra Hierpa</text>
 <text x="56" y="188" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, system-ui, sans-serif" font-size="20" fill="#d1d5db">GIS &amp; full-stack developer building with TypeScript</text>
 <g transform="translate(56 208)">
   <rect width="236" height="30" rx="15" fill="#3b3320"/>

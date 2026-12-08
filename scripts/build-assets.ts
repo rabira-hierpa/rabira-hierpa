@@ -95,14 +95,14 @@ function banner(mode: Mode): string {
 </g>
 <circle cx="960" cy="100" r="12" fill="${t.secondary}" stroke="${t.primary}" stroke-width="4"/>
 <text x="56" y="92" font-family="${FONT}" font-size="20" font-weight="500" fill="${t.primary}">rz-codes</text>
-<text x="56" y="150" font-family="${FONT}" font-size="52" font-weight="700" fill="${t.text}">Rabira Hierpa</text>
+<text x="56" y="150" font-family="${FONT}" font-size="52" font-weight="700" fill="${t.text}">Rabra Hierpa</text>
 <text x="56" y="188" font-family="${FONT}" font-size="20" fill="${t.muted}">GIS &amp; full-stack developer building with TypeScript</text>
 <g transform="translate(56 208)">
   <rect width="236" height="30" rx="15" fill="${t.chipBg}"/>
   <circle cx="18" cy="15" r="5" fill="#22c55e"/>
   <text x="32" y="20" font-family="${FONT}" font-size="13" font-weight="600" fill="${t.chipText}">Open to work &amp; collaboration</text>
 </g>`;
-  return svg(W, H, body, "Rabira Hierpa — GIS and full-stack developer");
+  return svg(W, H, body, "Rabra Hierpa — GIS and full-stack developer");
 }
 
 // --------------------------------------------------------------- buttons
