@@ -37,7 +37,7 @@ const rows = lines.map((l, i) => `<text x="40" y="${150 + i * 28}" font-family="
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Recent GitHub activity"><title>Recent GitHub activity</title>
 <rect width="${W}" height="${H}" rx="16" fill="#101114"/><rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="15.5" fill="none" stroke="#25272c"/>
 ${stat(40, own, "PUBLIC REPOS")}${stat(260, stars, "STARS")}${stat(420, user.followers, "FOLLOWERS")}
-<circle cx="${W - 150}" cy="52" r="4" fill="#43b581"><animate attributeName="opacity" values="1;.25;1" dur="2.4s" repeatCount="indefinite"/></circle><text x="${W - 40}" y="57" text-anchor="end" font-family="${MONO}" font-size="12" letter-spacing="2" fill="#8a8b93">LIVE FROM GITHUB</text>
+<circle cx="${W - 232}" cy="52" r="4" fill="#43b581"><animate attributeName="opacity" values="1;.25;1" dur="2.4s" repeatCount="indefinite"/></circle><text x="${W - 40}" y="57" text-anchor="end" font-family="${MONO}" font-size="12" letter-spacing="2" fill="#8a8b93">LIVE FROM GITHUB</text>
 <line x1="40" y1="108" x2="${W - 40}" y2="108" stroke="#25272c"/>
 ${rows}
 <text x="${W - 40}" y="${H - 20}" text-anchor="end" font-family="${MONO}" font-size="11" fill="#6f7078">Addis Ababa time · updated ${new Date().toISOString().slice(0, 16).replace("T", " ")} UTC</text>

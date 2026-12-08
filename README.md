@@ -11,6 +11,8 @@
 
 <a href="https://github.com/rabira-hierpa/nightshift"><img src="assets/nightshift.svg" alt="nightshift: from a Ready task in Notion to a draft pull request overnight" width="100%"/></a>
 
+<br/>
+
 <a href="https://nightshift.rzcodes.com"><img src="assets/dashboard.svg" alt="The nightshift dashboard" width="100%"/></a>
 
 ```bash
