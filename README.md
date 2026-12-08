@@ -1,30 +1,66 @@
-<h1 align="center">Hi 👋, I'm Rabra</h1>
-<h3 align="center">FOSS enthusiast, GIS Developer, Linux Guru and avid JavaScript developer! </h3>
+<div align="center">
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=rabira-hierpa&label=Profile%20views&color=0e75b6&style=flat" alt="rabira-hierpa" /> </p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Rabira Hierpa — GIS and full-stack developer" width="100%">
+</picture>
 
-- 🔭 I’m currently working on the PERN Stack and AWS EC2 Instance
-- 🌱 I’m currently learning Nest.js
-- 👯 I’m looking to collaborate on Open Source Linux Apps, GIS Projects and JavaScript libraries/frameworks
-- 🤔 I’m looking for help with Test Driven Development,Database Design
-- 💬 Ask me about Front-end development, GIS Analysis, Linux System Adminstration
-- 📫 You can reach me on: [Telegram](https://t.me/rzcodes)
-- 😄 Pronouns: ረብራ
-- ⚡ Fun fact: ...
+<br>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/rabira" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rabira" height="30" width="40" /></a>
-</p>
+<a href="https://rz-codes.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-site-dark.svg"><img src="assets/btn-site-light.svg" alt="rz-codes.com" height="40"></picture></a>
+<a href="https://blog.rz-codes.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-blog-dark.svg"><img src="assets/btn-blog-light.svg" alt="Blog" height="40"></picture></a>
+<a href="https://t.me/rzcodes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-telegram-dark.svg"><img src="assets/btn-telegram-light.svg" alt="Telegram" height="40"></picture></a>
+<a href="https://linkedin.com/in/rabira"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" alt="LinkedIn" height="40"></picture></a>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+</div>
 
-<p style="margin-right:10px">&nbsp;
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=rabira-hierpa&show_icons=true&locale=en&count_private=true&theme=aura_dark&hide_border=false" alt="rabira-hierpa" />
-  </p>
-  <p style="margin-right:10px">
-<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rabira-hierpa&hide=html,css,scss,jupyter%20notebook,c%23,c%2B%2B%0A,php,&hide_title=false&hide_border=false&layout=compact&langs_count=5&theme=aura_dark&show_icons=true" />
-</p>
+## 👋 Hi, I'm Rabira
 
+I build maps, tools and web apps with **TypeScript**: transit and GIS software, local-first desktop apps, and developer tooling. I care about open source, Linux, and software that works for Amharic speakers and Ethiopian cities.
 
+### 🤝 Work with me
+
+| For | Details |
+| --- | --- |
+| **Hiring** | Front-end and full-stack roles, especially around maps, GIS and data-heavy UIs. Message me on [LinkedIn](https://linkedin.com/in/rabira) or [Telegram](https://t.me/rzcodes). |
+| **Collaborating** | Open-source Linux apps, GIS projects and JavaScript/TypeScript libraries. Open an issue on any repo below or say hi on [Telegram](https://t.me/rzcodes). |
+| **Ask me about** | Front-end development · GIS analysis · transit data (GTFS) · Linux system administration |
+
+## 🚀 Featured work
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/rabira-hierpa/Nota"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nota-dark.svg"><img src="assets/card-nota-light.svg" alt="Nota: offline Amharic notes you can write or speak" width="100%"></picture></a></td>
+    <td width="50%"><a href="https://github.com/rabira-hierpa/nightshift"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nightshift-dark.svg"><img src="assets/card-nightshift-light.svg" alt="nightshift: self-hosted overnight coding agents" width="100%"></picture></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/rabira-hierpa/dandii"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-dandii-dark.svg"><img src="assets/card-dandii-light.svg" alt="Dandii: transit route management for Addis Ababa" width="100%"></picture></a></td>
+    <td width="50%"><a href="https://github.com/rabira-hierpa/rearc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rearc-dark.svg"><img src="assets/card-rearc-light.svg" alt="ReArc: transport network analysis blog series" width="100%"></picture></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/rabira-hierpa/rz-codes-next"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rz-codes-dark.svg"><img src="assets/card-rz-codes-light.svg" alt="rz-codes.com: portfolio and blog on Next.js and Payload CMS" width="100%"></picture></a></td>
+    <td width="50%"><a href="https://github.com/rabira-hierpa?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-more-dark.svg"><img src="assets/card-more-light.svg" alt="More repositories on GitHub" width="100%"></picture></a></td>
+  </tr>
+</table>
+
+- **[Nota](https://nota.et)** is a Bear-style desktop notes app for Amharic. The **Hohe** speech model runs on your computer, so voice notes and dictation never leave it.
+- **[nightshift](https://github.com/rabira-hierpa/nightshift)** turns Notion tasks into reviewed draft PRs overnight, using the Claude and Cursor subscriptions you already pay for.
+- **[Dandii](https://dandii.app)** is a public transit map and operations console for Addis Ababa with a GTFS feed editor and role-based access.
+- **[ReArc](https://blog.rz-codes.com)** is a companion repo for a blog series, with each part a tagged milestone you can run.
+
+## 🧰 Stack
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, Tailwind, ArcGIS, MapLibre, PostGIS, PostgreSQL, Prisma, Docker, Linux, Electron" width="100%">
+</picture>
+</div>
+
+## ✍️ Writing
+
+I write about what I'm building at **[blog.rz-codes.com](https://blog.rz-codes.com)**, including the ReArc series on Next.js and the ArcGIS Maps SDK.
+
+<div align="center">
+<sub>Built with the same red-and-yellow palette as <a href="https://rz-codes.com">rz-codes.com</a>. The artwork is generated by <a href="scripts/build-assets.ts"><code>scripts/build-assets.ts</code></a>.</sub>
+</div>

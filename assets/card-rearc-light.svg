@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="168" viewBox="0 0 480 168" role="img" aria-label="ReArc: Google-Maps-style transport network analysis, built as a blog series.">
+<title>ReArc: Google-Maps-style transport network analysis, built as a blog series.</title>
+
+<rect x="0.5" y="0.5" width="479" height="167" rx="14" fill="#ffffff" stroke="#e5e7eb"/>
+<rect x="0.5" y="24" width="5" height="40" fill="#dc2626"/>
+<text x="28" y="46" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, system-ui, sans-serif" font-size="20" font-weight="700" fill="#1a1a1a">ReArc</text>
+<text x="456" y="46" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#dc2626">blog.rz-codes.com ↗</text>
+<text x="28" y="78" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, system-ui, sans-serif" font-size="13.5" fill="#4b5563">Google-Maps-style transport network analysis,</text>
+<text x="28" y="99" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, system-ui, sans-serif" font-size="13.5" fill="#4b5563">built as a blog series.</text>
+<g transform="translate(28 126)"><rect width="90" height="24" rx="12" fill="#fef9c3"/><text x="45" y="16" text-anchor="middle" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, system-ui, sans-serif" font-size="12" font-weight="500" fill="#713f12">Next.js 16</text></g>
+<g transform="translate(126 126)"><rect width="104" height="24" rx="12" fill="#fef9c3"/><text x="52" y="16" text-anchor="middle" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, system-ui, sans-serif" font-size="12" font-weight="500" fill="#713f12">ArcGIS SDK 5</text></g>
+<g transform="translate(238 126)"><rect width="97" height="24" rx="12" fill="#fef9c3"/><text x="48.5" y="16" text-anchor="middle" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, system-ui, sans-serif" font-size="12" font-weight="500" fill="#713f12">Tailwind v4</text></g>
+</svg>
